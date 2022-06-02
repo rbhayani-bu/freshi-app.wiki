@@ -1,11 +1,11 @@
 Welcome to the freshi-app wiki!
 
 # Wiki Pages
-* [Development Environment Setup](https://github.com/tliss/freshi-app/wiki/Development-Environment-Setup)
-* [DevOps](https://github.com/tliss/freshi-app/wiki/DevOps)
-* [Personas](https://github.com/tliss/freshi-app/wiki/Personas)
-* [Git Tips](https://github.com/tliss/freshi-app/wiki/Git-Tips)
-* [Project Layout](https://github.com/tliss/freshi-app/wiki/Project-Layout)
+* [Development Environment Setup](https://github.com/rbhayani-bu/freshi-app/wiki/Development-Environment-Setup)
+* [DevOps](https://github.com/rbhayani-bu/freshi-app/wiki/wiki/DevOps)
+* [Personas](https://github.com/rbhayani-bu/freshi-app/wiki/Personas)
+* [Git Tips](https://github.com/rbhayani-bu/freshi-app/wiki/Git-Tips)
+* [Project Layout](https://github.com/rbhayani-bu/freshi-app/wiki/Project-Layout)
 
 # Other Links
 * [Trello Board](https://trello.com/b/gy5vIJHy/cs673-team2)
